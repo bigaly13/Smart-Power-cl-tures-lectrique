@@ -1,0 +1,379 @@
+body {
+    font-family: "Trebuchet MS", "Geneva", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    background-color: #ddd;
+    color: #111;
+    min-height: 100%;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+section {
+    margin-top: 80px;
+}
+
+/* Images globales */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+    width: 100%;
+}
+
+/* container */
+.menu-container {
+    max-width: 3200px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 75px;
+}
+
+.menu-content ul {
+    display: flex;
+    gap: 15px;
+}
+
+.menu-content li {
+    list-style: none;
+}
+
+.menu-content a {
+    text-decoration: none;
+    color: #000;
+}
+
+.menu-content a:hover {
+    color: #00f;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: #000;
+    margin: 4px 0;
+    transition: 0.4s;
+}
+
+.title {
+    background: url(img001.webp) center / cover no-repeat;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.title h1 {
+    background: #00f;
+    border-radius: 12px;
+    color: yellow;
+    text-shadow: 2px 2px 5px #f4f4f4;
+    font-size: 39px;
+}
+
+.title h2 {
+    text-shadow: 3px 0 3px #ddd;
+    font-size: 35px;
+}
+
+.modif-yellow {
+    color: #a8a80b;
+    text-shadow: 2px 2px 5px yellow;
+    font-weight: bold;
+}
+
+.modif { color: #00f; }
+
+.main-section {
+  background: #fff;
+}
+
+/* masque le débordement */
+.main-container {
+  overflow: hidden;
+}
+
+/* conteneur FIXE */
+.main-content {
+  overflow: hidden;
+  padding: 10px;
+}
+
+/* c’est CET élément qui scroll */
+.main-content-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+}
+
+/* pause au hover */
+.main-content-track:hover {
+  animation-play-state: paused;
+}
+
+/* images */
+.main-content-track img {
+  height: 250px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.main-content-track img:hover {
+    transform: scale(1.15);
+    z-index: 10;
+}
+
+
+/* animation */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+article {
+    display: flex;
+    justify-content: center;
+} 
+
+.service-container {
+    max-width: 900px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 2px 4px 8px;
+}
+
+.service-content {
+    flex: 1;
+}
+
+.contact {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+h2 {
+    text-align: center;
+    padding-top: 19px;
+}
+
+.contact-section {
+    background: url(img002.jpg) center / cover no-repeat;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 100%;
+    background: transparent;
+}
+
+.infos-container {
+    display: flex;
+    align-items: center;
+    background: #1c1c1c;
+    padding: 20px;
+    margin-bottom: 12px;
+    border-radius: 12px; 
+    box-shadow: 2px 4px 8px;
+    max-width: 350px;
+}
+
+.icon {
+    width: 55px;
+    height: 55px;
+    background: #00bcd4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.icon i {
+    color:#000;
+    font-size: 20px;
+}
+
+.content h4 {
+    color: #fff;
+    margin: 0;
+}
+
+.content p {
+    color: #aaa;
+    margin: 5px 0;
+}
+
+.content a {
+    color:#00bcd4;
+    text-decoration: none;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 350px;
+}
+
+.form-container {
+    background: #1c1c1c;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 2px 4px 8px;
+}
+
+label {
+    color: #fff;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: transparent;
+    border: 1px solid #333;
+    color: #fff;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #00f;
+    box-shadow: 0 0 10px #00f;
+}
+
+textarea {
+    height: 50px;
+    resize: none;
+}
+
+button i {
+    margin-left: 8px;
+}
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #00f, #00bcd4);
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.about-section {
+    background: url(cam01.webp) center / cover no-repeat;
+}
+
+.about-section h2 {
+    background: transparent;
+}
+
+.about-content ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+}
+
+.about-content li {
+    background: #a8a80b;
+}
+
+.about-container,
+.main-container p {
+    padding: 12px;
+}
+
+@media (max-width: 700px) {
+
+    .hamburger {
+        display: flex;
+    }
+
+    .menu-content {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.208);
+        backdrop-filter: blur(9px);
+        transform: translateX(-100%);
+        transition: 0.4s;
+    }
+
+    .menu-content.active {
+        transform: translateX(0);
+    }
+
+    .menu-content ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+
+    .service-content {
+        text-align: left;
+    }
+
+    .menu-content.active{
+        transform: translateX(0);
+    }
+
+    .hamburger.active span:nth-child(1){
+        transform: rotate(45deg) translate(5px, 6px);
+    }
+
+    .hamburger.active span:nth-child(2){
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3){
+        transform: rotate(-45deg) translate(5px, -6px);
+    }
+}
